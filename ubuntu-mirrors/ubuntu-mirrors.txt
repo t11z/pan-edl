@@ -11,7 +11,6 @@ archive.ubuntumirror.dei.uc.pt/
 atl.mirrors.clouvider.net/
 aze.archive.ubuntu.com/
 b.mirror.uk.isp.sky/
-cdn.ubuntu.repo.cloudeka.id/
 cz.archive.ubuntu.com/
 dal.mirrors.clouvider.net/
 de.mirrors.clouvider.net/
@@ -205,6 +204,7 @@ mirror.group.one/
 mirror.gsl.icu/
 mirror.hashy0917.net/
 mirror.hep.gg/
+mirror.herza.id/
 mirror.hnd.cl/
 mirror.hoobly.com/
 mirror.hostafrica.co.za/
