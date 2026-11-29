@@ -32,7 +32,6 @@ ftp.belnet.be/
 ftp.byfly.by/
 ftp.caliu.cat/
 ftp.cc.uoc.gr/
-ftp.corbina.net/
 ftp.csuc.cat/
 ftp.cvut.cz/
 ftp.dei.uc.pt/
@@ -64,7 +63,6 @@ ftp.muug.ca/
 ftp.nluug.nl/
 ftp.otenet.gr/
 ftp.psnc.pl/
-ftp.riken.jp/
 ftp.rnl.tecnico.ulisboa.pt/
 ftp.rz.tu-bs.de/
 ftp.sakura.ad.jp/
@@ -101,6 +99,8 @@ ir.archive.ubuntu.com/
 it1.mirror.vhosting-it.com/
 it2.mirror.vhosting-it.com/
 kartolo.sby.datautama.net.id/
+kebo.pens.ac.id/
+kebo.vlsm.org/
 kozyatagi.mirror.guzel.net.tr/
 kr.mirror.tefexia.net/
 la.mirrors.clouvider.net/
@@ -150,7 +150,6 @@ mirror.cloudhosting.lv/
 mirror.cmkl.ac.th/
 mirror.cogentco.com/
 mirror.colocenter.nl/
-mirror.corbina.net/
 mirror.cosmiclinux.com/
 mirror.cov.ukservers.com/
 mirror.creoline.net/
@@ -531,6 +530,7 @@ ubuntu-mirror.bhtelecom.ba/
 ubuntu-mirror.puq.apoapsis.cl/
 ubuntu-mirror.snu.edu.in/
 ubuntu-mirror.ufes.br/
+ubuntu-ports.mirror.net.in/
 ubuntu.anexia.at/
 ubuntu.btit.nz/
 ubuntu.c3sl.ufpr.br/
@@ -561,7 +561,6 @@ ubuntu.man.lodz.pl/
 ubuntu.mirror.ac.ke/
 ubuntu.mirror.constant.com/
 ubuntu.mirror.digitalpacific.com.au/
-ubuntu.mirror.frontiernet.net/
 ubuntu.mirror.garr.it/
 ubuntu.mirror.globo.tech/
 ubuntu.mirror.gnc.am/
