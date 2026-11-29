@@ -170,6 +170,7 @@ lidsol.fi-b.unam.mx/
 linuxsoft.cern.ch/
 merlin.fit.vutbr.cz/
 miroir.univ-lorraine.fr/
+mirror-mk.interspace.com/
 mirror.0x626b.com/
 mirror.141networks.com/
 mirror.23m.com/
@@ -274,6 +275,7 @@ mirror.unix-solutions.be/
 mirror.us.leaseweb.net/
 mirror.us.oneandone.net/
 mirror.veesp.com/
+mirror.vinehost.net/
 mirror.vpgrp.io/
 mirror.wtnet.de/
 mirror.xeonbd.com/
@@ -284,6 +286,7 @@ mirror.zyner.org/
 mirror1.infomaniak.com/
 mirror2.infomaniak.com/
 mirrors.accretive-networks.net/
+mirrors.bfsu.edu.cn/
 mirrors.bloomu.edu/
 mirrors.cloudforest.co.th/
 mirrors.coreix.net/
@@ -315,7 +318,6 @@ mirrors.xtom.jp/
 mirrors.xtom.nl/
 mirrors.zju.edu.cn/
 mirrorservice.org/
-nl.mirror.flokinet.net/
 nyc.mirrors.clouvider.net/
 opensource.nchc.org.tw/
 pkg.adfinis-on-exoscale.ch/
