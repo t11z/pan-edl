@@ -217,7 +217,6 @@ mirror.ihost.md/
 mirror.informatik.tu-freiberg.de/
 mirror.init7.net/
 mirror.insacom.cl/
-mirror.ipb.de/
 mirror.it.ubc.ca/
 mirror.it4i.cz/
 mirror.iway.ch/
