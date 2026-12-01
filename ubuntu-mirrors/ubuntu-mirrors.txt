@@ -511,7 +511,6 @@ rsync.mirrors.ustc.edu.cn/
 rsync.mirrorservice.org/
 rsync.techlabs.co.kr/
 rsync.ubuntu.nautile.nc/
-rsync.udc.es/
 rsync.uni-bayreuth.de/
 rsync.yuki.net.uk/
 security.ubuntu.com/

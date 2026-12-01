@@ -7,6 +7,7 @@ al-mirror.a2hosting.com/
 alma.acidman.thelefty.org/
 alma.as3741.net/
 alma.grid.wayne.edu/
+alma.hostingdunyam.com.tr/
 alma.idhosting.pl/
 alma.mirror.nyuad.nyu.edu/
 alma.mirror.serversaustralia.com.au/
@@ -44,7 +45,6 @@ almalinux.mirrors.behostings.net/
 almalinux.mirrors.itworxx.de/
 almalinux.mirrors.ovh.net/
 almalinux.mirrorservice.org/
-almalinux.mobinhost.com/
 almalinux.netforce.hosting/
 almalinux.nic.cz/
 almalinux.org/
@@ -59,11 +59,9 @@ almalinux.web.trex.fi/
 almamirror.netdirekt.com.tr/
 almamirror.phoenixnap.com/
 alpha-labs.net/
-amscloud.co.id/
 aptus.co.tz/
 arc.kcl.ac.uk/
 ash.mirrors.clouvider.net/
-asnet.am/
 atl.mirrors.clouvider.net/
 atl.mirrors.ezscale.cloud/
 atl.mirrors.knownhost.com/
@@ -81,7 +79,6 @@ bos.aws.repo.almalinux.org/
 brentk.io/
 bugs.almalinux.org/
 bytes.ua/
-capital.hoster.kz/
 cat.pdx.edu/
 cc.in2p3.fr/
 citrahost.com/
@@ -95,8 +92,8 @@ cosi.clarkson.edu/
 csclub.uwaterloo.ca/
 dal.mirrors.clouvider.net/
 datamossa.com/
-datautama.net.id/
 de.mirrors.clouvider.net/
+dedic-center.ru/
 den.aws.repo.almalinux.org/
 dewabiz.com/
 distrohub.kyiv.ua/
@@ -118,6 +115,7 @@ fcix.net/
 fibia.dk/
 flokinet.is/
 for.aws.repo.almalinux.org/
+forksystems.mm.fcix.net/
 fr2.rpmfind.net/
 free.nchc.org.tw/
 freehost.com.ua/
@@ -167,6 +165,7 @@ hoster.kz/
 hosterion.ro/
 hostico.ro/
 hostiko.com.ua/
+hostingdunyam.com.tr/
 iad.mirror.rackspace.com/
 icscoe.jp/
 idcloudhost.com/
@@ -190,7 +189,6 @@ jetserver.co.il/
 jingk.ai/
 jurassicinnovations.com/
 jvosquared.com/
-kartolo.sby.datautama.net.id/
 katapult.io/
 kozyatagi.mirror.guzel.net.tr/
 krfoss.org/
@@ -231,8 +229,6 @@ mirror.almalinux.si/
 mirror.alpha-labs.net/
 mirror.alpha-labs.net::almalinux/
 mirror.alwyzon.net/
-mirror.amscloud.co.id/
-mirror.amscloud.co.id::almalinux/
 mirror.anquan.cl/
 mirror.aptus.co.tz/
 mirror.arc.kcl.ac.uk/
@@ -260,6 +256,7 @@ mirror.dal.nexril.net/
 mirror.datacenter.by/
 mirror.datamossa.io/
 mirror.de.leaseweb.net/
+mirror.dedic-center.ru/
 mirror.dewabiz.com/
 mirror.digitalpacific.com.au/
 mirror.diyarciftci.xyz/
@@ -279,11 +276,11 @@ mirror.fiu.edu/
 mirror.flo.c-f.ro/
 mirror.fmt-2.serverforge.org/
 mirror.freedif.org/
-mirror.gi.co.id/
 mirror.gozunga.com/
 mirror.grid.uchicago.edu/
 mirror.group.one/
 mirror.hashy0917.net/
+mirror.hep.gg/
 mirror.herza.id/
 mirror.hnd.cl/
 mirror.hoasted.com/
@@ -310,10 +307,10 @@ mirror.jingk.ai/
 mirror.junda.nl/
 mirror.karneval.cz/
 mirror.kku.ac.th/
+mirror.krfoss.org/
 mirror.latigo.net/
 mirror.lchs.network/
 mirror.leitecastro.com/
-mirror.limda.net/
 mirror.linux.duke.edu/
 mirror.linux.ec/
 mirror.liteserver.nl/
@@ -334,6 +331,7 @@ mirror.netsite.dk/
 mirror.netzwerge.de/
 mirror.nevacloud.com/
 mirror.nforce.com/
+mirror.nl.altushost.com/
 mirror.nl.leaseweb.net/
 mirror.nodesdirect.com/
 mirror.nodespace.com/
@@ -402,7 +400,6 @@ mirror1.sox.rs/
 mirror3.krfoss.org/
 mirrors.aliyun.com/
 mirrors.almalinux.org/
-mirrors.asnet.am/
 mirrors.bkns.vn/
 mirrors.bmcc.edu/
 mirrors.bytes.ua/
@@ -460,7 +457,6 @@ mirrors.xtom.ee/
 mirrors.xtom.jp/
 mirrors.xtom.nl/
 mnl.aws.repo.almalinux.org/
-mobinhost.com/
 monovm.com/
 mr.heru.id/
 msp.aws.repo.almalinux.org/
@@ -474,6 +470,7 @@ nevacloud.com/
 nexril.net/
 nhanhoa.com/
 nl.mirrors.clouvider.net/
+nnenix.mm.fcix.net/
 nocix.mm.fcix.net/
 nodesdirect.com/
 nyc.mirrors.clouvider.net/
@@ -512,7 +509,6 @@ rpmfind.net/
 rsync-linuxsoft.cern.ch/
 rsync.elhacker.net/
 rsync.gtlib.gatech.edu/
-rsync.mirror.gi.co.id/
 rsync.mirrorservice.org/
 rsync.nic.funet.fi/
 rsync.repo.almalinux.org/
@@ -537,6 +533,7 @@ syd.mirror.rackspace.com/
 tc.edu.tw/
 team-cymru.com/
 team.blue/
+teamhydra.dev/
 tech.africa/
 telepoint.bg/
 teraswitch.com/
@@ -554,6 +551,7 @@ usi.edu/
 veesp.com/
 vhost.vn/
 vn-mirrors.vhost.vn/
+volico.mm.fcix.net/
 vpsttt.com/
 wayne.edu/
 wiki.almalinux.org/
@@ -608,7 +606,6 @@ www.fnal.gov/
 www.garr.it/
 www.gbnetwork.com/
 www.gethosted.online/
-www.gi.co.id/
 www.gigenet.com/
 www.group.one/
 www.gtlib.gatech.edu/
@@ -638,7 +635,6 @@ www.kku.ac.th/
 www.knownhost.com/
 www.lchs.com.au/
 www.letscloud.io/
-www.limda.net/
 www.linkedin.com/
 www.lip6.fr/
 www.liquid.tech/
