@@ -234,6 +234,7 @@ mirror.lzu.edu.cn/
 mirror.maeen.sa/
 mirror.marwan.ma/
 mirror.mephi.ru/
+mirror.mirohost.net/
 mirror.mk.de/
 mirror.mythic-beasts.com/
 mirror.neftm.ru/
@@ -253,7 +254,6 @@ mirror.raiolanetworks.com/
 mirror.retropc.se/
 mirror.sabay.com.kh/
 mirror.sg.gs/
-mirror.shomepower.com/
 mirror.siena.edu/
 mirror.sinavps.ch/
 mirror.sitsa.com.ar/
