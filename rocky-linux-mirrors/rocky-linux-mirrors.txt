@@ -2,7 +2,6 @@
 a1.mk/
 africloud.com/
 agdsn.de/
-amscloud.co.id/
 at.dyi.ng/
 at.mirrors.cicku.me/
 auth.gr/
@@ -58,7 +57,6 @@ mirror.accum.se/
 mirror.admax.se/
 mirror.africloud.com/
 mirror.alastyr.com/
-mirror.amscloud.co.id/
 mirror.bahnhof.net/
 mirror.chpc.utah.edu/
 mirror.cloudbt.com/

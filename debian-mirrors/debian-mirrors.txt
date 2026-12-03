@@ -65,7 +65,6 @@ debian.pop-sc.rnp.br/
 debian.proxad.net/
 debian.redimadrid.es/
 debian.redparra.com/
-debian.repo.cure.edu.uy/
 debian.saix.net/
 debian.snt.utwente.nl/
 debian.superhosting.cz/
@@ -221,9 +220,9 @@ mirror.it.ubc.ca/
 mirror.it4i.cz/
 mirror.iway.ch/
 mirror.johnnybegood.fr/
+mirror.keystealth.org/
 mirror.kku.ac.th/
 mirror.kpfu.ru/
-mirror.lagoon.nc/
 mirror.lchost.net/
 mirror.limda.net/
 mirror.linux.org.au/
@@ -304,6 +303,7 @@ mirrors.lug.mtu.edu/
 mirrors.nav.ro/
 mirrors.netix.net/
 mirrors.nxthost.com/
+mirrors.ocf.berkeley.edu/
 mirrors.pidginhost.com/
 mirrors.powernet.com.ru/
 mirrors.qlu.edu.cn/
