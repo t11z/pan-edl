@@ -75,6 +75,7 @@ debian.uchicago.edu/
 debian.uevora.pt/
 debian.uni-due.de/
 debian.volia.net/
+debian.vranetworks.lat/
 debian.web.trex.fi/
 debian.xtdv.net/
 debianmirror.una.ac.cr/
@@ -322,6 +323,7 @@ mirrorservice.org/
 nyc.mirrors.clouvider.net/
 opensource.nchc.org.tw/
 pkg.adfinis-on-exoscale.ch/
+plug-mirror.rcac.purdue.edu/
 pubmirror.plutex.de/
 repo.ialab.dsu.edu/
 repo.ifca.es/
