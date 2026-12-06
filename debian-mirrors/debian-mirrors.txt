@@ -254,6 +254,7 @@ mirror.raiolanetworks.com/
 mirror.retropc.se/
 mirror.sabay.com.kh/
 mirror.sg.gs/
+mirror.shomepower.com/
 mirror.siena.edu/
 mirror.sinavps.ch/
 mirror.sitsa.com.ar/

@@ -75,6 +75,7 @@ mirror.karneval.cz/
 mirror.krfoss.org/
 mirror.maeen.sa/
 mirror.marwan.ma/
+mirror.netplanety.com.br/
 mirror.netsite.dk/
 mirror.netzwerge.de/
 mirror.nevacloud.com/
@@ -126,6 +127,7 @@ mirrors.upr.edu/
 mirrors.vcea.wsu.edu/
 missouri.edu/
 neterra.net/
+netplanety.com.br/
 nevacloud.com/
 ossplanet.net/
 ourhost.az/
@@ -188,6 +190,7 @@ rockylinux.org/
 rockylinux.uni-sofia.bg/
 rsync.krfoss.org/
 rsync.mirrorservice.org/
+rsync.netplanety.com.br/
 rsync5.krfoss.org/
 rsync6.krfoss.org/
 ru.dyi.ng/
