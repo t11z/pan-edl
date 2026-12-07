@@ -21,6 +21,7 @@ distro.ibiblio.org/
 distrohub.kyiv.ua/
 dl.rockylinux.org/
 download.rockylinux.org/
+elice.io/
 en.isoc.org.il/
 esto.network/
 fosszone.csd.auth.gr/
@@ -64,6 +65,7 @@ mirror.cogentco.com/
 mirror.cpsc.ucalgary.ca/
 mirror.dc.uz/
 mirror.dst.ca/
+mirror.elice.io/
 mirror.eu.ossplanet.net/
 mirror.freethought.uk/
 mirror.hnd.cl/
