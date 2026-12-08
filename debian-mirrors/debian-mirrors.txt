@@ -27,6 +27,7 @@ debian.csie.ntu.edu.tw/
 debian.dynamica.it/
 debian.envisagecloud.net.za/
 debian.ethz.ch/
+debian.grena.ge/
 debian.grn.cat/
 debian.inf.tu-dresden.de/
 debian.interhost.co.il/
@@ -35,6 +36,7 @@ debian.ipsys.bf/
 debian.iskon.hr/
 debian.koyanet.lv/
 debian.lagis.at/
+debian.linux.n0c.ca/
 debian.lth.se/
 debian.ludost.net/
 debian.mirror.ac.ke/
@@ -206,7 +208,6 @@ mirror.estone.ca/
 mirror.eu.oneandone.net/
 mirror.eviltech.co/
 mirror.famaserver.com/
-mirror.flo.c-f.ro/
 mirror.fsmg.org.nz/
 mirror.gitoyen.net/
 mirror.gsl.icu/
@@ -225,7 +226,6 @@ mirror.keystealth.org/
 mirror.kku.ac.th/
 mirror.kpfu.ru/
 mirror.lchost.net/
-mirror.limda.net/
 mirror.linux.org.au/
 mirror.linux.ro/
 mirror.litnet.lt/
