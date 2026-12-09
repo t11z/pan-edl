@@ -106,7 +106,6 @@ mirror.uepg.br/
 mirror.uv.es/
 mirror.verinomi.com/
 mirror.veritescil.com.tr/
-mirror.volia.net/
 mirror.vsm.sh/
 mirror.web-ster.com/
 mirror.wonchan.net/
@@ -191,7 +190,6 @@ rockylinux.mirrorservice.org/
 rockylinux.netforce.hosting/
 rockylinux.org/
 rockylinux.uni-sofia.bg/
-rockylinux.volia.net/
 rsync.krfoss.org/
 rsync.mirrorservice.org/
 rsync.netplanety.com.br/
