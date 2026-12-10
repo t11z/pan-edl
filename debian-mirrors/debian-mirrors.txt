@@ -229,7 +229,6 @@ mirror.linux.org.au/
 mirror.linux.ro/
 mirror.litnet.lt/
 mirror.lug.umbc.edu/
-mirror.lzu.edu.cn/
 mirror.maeen.sa/
 mirror.marwan.ma/
 mirror.mephi.ru/
