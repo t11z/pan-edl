@@ -82,6 +82,7 @@ debian.web.trex.fi/
 debian.xtdv.net/
 debianmirror.una.ac.cr/
 depot-debian.univ-reunion.fr/
+distrohub.kyiv.ua/
 free.hands.com/
 ftp-stud.hs-esslingen.de/
 ftp.acc.umu.se/

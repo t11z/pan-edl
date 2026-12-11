@@ -14,7 +14,6 @@ download.opensuse.id/
 download.opensuse.org/
 download.org/
 en.opensuse.org/
-espejito.fder.edu.uy/
 fcix.net/
 fr2.rpmfind.net/
 free.nchc.org.tw/
@@ -128,7 +127,6 @@ opensuse.mirror.liquidtelecom.com/
 opensuse.mirror.liteserver.nl/
 opensuse.mirror.net.za/
 opensuse.mirror.simafri.com/
-opensuse.mirrors.proxad.net/
 opensuse.org/
 opensuse.ucom.am/
 pkg.adfinis-on-exoscale.ch/
@@ -160,9 +158,7 @@ www.cedia.org.ec/
 www.csc.fi/
 www.deac.eu/
 www.dogado.de/
-www.fder.edu.uy/
 www.fedora.md/
-www.free.fr/
 www.garr.it/
 www.gatech.edu/
 www.gigenet.com/

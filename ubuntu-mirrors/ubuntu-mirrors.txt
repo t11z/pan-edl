@@ -19,6 +19,7 @@ deb.campolargo.pr.gov.br/
 debian.charite.de/
 distrib-coffee.ipsl.jussieu.fr/
 distrohub.kyiv.ua/
+download.nust.na/
 downloads.exascale.co.uk/
 drmirror.physi.uni-heidelberg.de/
 dsync.krfoss.org/
@@ -255,7 +256,6 @@ mirror.math.ucdavis.edu/
 mirror.metrocast.net/
 mirror.mia.velocihost.net/
 mirror.mirohost.net/
-mirror.mm-ix.net/
 mirror.mrjester.net/
 mirror.mvizn.com/
 mirror.mythic-beasts.com/
@@ -383,7 +383,6 @@ mirror1.ku.ac.th/
 mirror1.sox.rs/
 mirror1.totbb.net/
 mirror2.tuxinator.org/
-mirror5.krfoss.org/
 mirrors-ca.muzzy.us/
 mirrors-ubuntu.behostings.com/
 mirrors.accretive-networks.net/
@@ -529,7 +528,6 @@ ubuntu.ccns.ncku.edu.tw/
 ubuntu.cica.es/
 ubuntu.cs.nctu.edu.tw/
 ubuntu.cs.utah.edu/
-ubuntu.dcc.fc.up.pt/
 ubuntu.depo.gal/
 ubuntu.dts.mg/
 ubuntu.ethz.ch/
@@ -572,7 +570,6 @@ ubuntu.mirror.tudos.de/
 ubuntu.mirror.vu.lt/
 ubuntu.mirror.wearetriple.com/
 ubuntu.mirrors.linux.ro/
-ubuntu.mirrors.omnilance.com/
 ubuntu.mirrors.ovh.net/
 ubuntu.mirrors.pair.com/
 ubuntu.mobinhost.com/
