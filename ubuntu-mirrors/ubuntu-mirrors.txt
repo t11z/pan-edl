@@ -121,6 +121,7 @@ mirror.aarnet.edu.au/
 mirror.aktkn.sg/
 mirror.alastyr.com/
 mirror.alwyzon.net/
+mirror.amscloud.co.id/
 mirror.aptus.co.tz/
 mirror.arizona.edu/
 mirror.arvancloud.ir/
@@ -579,6 +580,7 @@ ubuntu.netforce.hosting/
 ubuntu.osuosl.org/
 ubuntu.otenet.gr/
 ubuntu.pars.host/
+ubuntu.parsvds.com/
 ubuntu.phoenixnap.com/
 ubuntu.pishgaman.net/
 ubuntu.repo.cure.edu.uy/
