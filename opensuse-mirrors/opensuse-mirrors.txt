@@ -14,6 +14,7 @@ download.opensuse.id/
 download.opensuse.org/
 download.org/
 en.opensuse.org/
+espejito.fder.edu.uy/
 fcix.net/
 fr2.rpmfind.net/
 free.nchc.org.tw/
@@ -23,6 +24,7 @@ ftp.fedora.md/
 ftp.funet.fi/
 ftp.gwdg.de/
 ftp.halifax.rwth-aachen.de/
+ftp.icm.edu.pl/
 ftp.jaist.ac.jp/
 ftp.linux.cz/
 ftp.linux.org.tr/
@@ -63,7 +65,6 @@ mirror.download.org/
 mirror.fcix.net/
 mirror.firstyear.id.au/
 mirror.freedif.org/
-mirror.hashy0917.net/
 mirror.ihost.md/
 mirror.kakao.com/
 mirror.karneval.cz/
@@ -158,13 +159,13 @@ www.cedia.org.ec/
 www.csc.fi/
 www.deac.eu/
 www.dogado.de/
+www.fder.edu.uy/
 www.fedora.md/
 www.garr.it/
 www.gatech.edu/
 www.gigenet.com/
 www.gtlib.gatech.edu/
 www.halifax.rwth-aachen.de/
-www.hashy0917.net/
 www.hs-esslingen.de/
 www.iphh.net/
 www.jaist.ac.jp/
