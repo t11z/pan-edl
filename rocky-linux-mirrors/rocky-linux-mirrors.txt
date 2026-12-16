@@ -80,7 +80,6 @@ mirror.marwan.ma/
 mirror.netplanety.com.br/
 mirror.netsite.dk/
 mirror.netzwerge.de/
-mirror.nevacloud.com/
 mirror.nju.edu.cn/
 mirror.nsc.liu.se/
 mirror.ourhost.az/
@@ -131,7 +130,6 @@ mirrors.vcea.wsu.edu/
 missouri.edu/
 neterra.net/
 netplanety.com.br/
-nevacloud.com/
 ossplanet.net/
 ourhost.az/
 pit.mirror.jurassicinnovations.com/
