@@ -139,7 +139,6 @@ ftp.pl.debian.org/
 ftp.psn.ru/
 ftp.psnc.pl/
 ftp.pt.debian.org/
-ftp.riken.jp/
 ftp.ru.debian.org/
 ftp.se.debian.org/
 ftp.sh.cvut.cz/
@@ -239,7 +238,6 @@ mirror.mirohost.net/
 mirror.mk.de/
 mirror.mythic-beasts.com/
 mirror.neftm.ru/
-mirror.nju.edu.cn/
 mirror.nl.cdn-perfprod.com/
 mirror.nl.leaseweb.net/
 mirror.nyist.edu.cn/
@@ -260,6 +258,7 @@ mirror.siena.edu/
 mirror.sinavps.ch/
 mirror.sitsa.com.ar/
 mirror.siwoo.org/
+mirror.sprinthost.ru/
 mirror.steadfast.net/
 mirror.telepoint.bg/
 mirror.tngnet.com/

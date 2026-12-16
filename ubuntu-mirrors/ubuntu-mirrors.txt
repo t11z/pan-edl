@@ -12,6 +12,7 @@ atl.mirrors.clouvider.net/
 aze.archive.ubuntu.com/
 b.mirror.uk.isp.sky/
 babylon.cs.uh.edu/
+cdn.repo.cloudeka.id/
 cz.archive.ubuntu.com/
 dal.mirrors.clouvider.net/
 de.mirrors.clouvider.net/
@@ -197,7 +198,6 @@ mirror.funkfreundelandshut.de/
 mirror.geekonweb.fr/
 mirror.gi.co.id/
 mirror.gofoss.xyz/
-mirror.gozunga.com/
 mirror.greennet.gl/
 mirror.group.one/
 mirror.gsl.icu/
@@ -515,6 +515,7 @@ sft.if.usp.br:/
 sg-mirrors.vhost.vn/
 softlibre.unizar.es/
 storage.dim.uchile.cl/
+suro.ubaya.ac.id/
 suse.uni-leipzig.de/
 tux.rainside.sk/
 tw1.mirror.blendbyte.net/
