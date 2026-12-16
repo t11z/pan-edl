@@ -12,6 +12,7 @@ edge.microsoft.com/
 edgepasskeysenclave.microsoft.com/
 edgeservices.bing.com/
 graph.microsoft.com/
+learn.microsoft.com/
 login.live.com/
 login.microsoft.com/
 msedge.api.cdp.microsoft.com/
