@@ -8,6 +8,7 @@ archive.ubuntu.mirror.ba/
 archive.ubuntu.mirror.rafal.ca/
 archive.ubuntu.nautile.nc/
 archive.ubuntumirror.dei.uc.pt/
+archive.webbservers.com/
 atl.mirrors.clouvider.net/
 aze.archive.ubuntu.com/
 b.mirror.uk.isp.sky/
@@ -99,6 +100,7 @@ giano.com.dist.unige.it/
 glua.ua.pt/
 gpl.savoirfairelinux.net/
 ir.archive.ubuntu.com/
+is.mirror.flokinet.net/
 it1.mirror.vhosting-it.com/
 it2.mirror.vhosting-it.com/
 kartolo.sby.datautama.net.id/
@@ -277,6 +279,7 @@ mirror.nl.altushost.com/
 mirror.nl.as215296.net/
 mirror.nl.leaseweb.net/
 mirror.nodesdirect.com/
+mirror.nogame-no.life/
 mirror.nyist.edu.cn/
 mirror.one.com/
 mirror.or.kr/
@@ -291,6 +294,7 @@ mirror.pit.teraswitch.com/
 mirror.plusserver.com/
 mirror.plustech.de/
 mirror.poliwangi.ac.id/
+mirror.premierdc.com.tr/
 mirror.previder.nl/
 mirror.ps.kz/
 mirror.rabisu.com/
@@ -383,6 +387,7 @@ mirror1.ku.ac.th/
 mirror1.sox.rs/
 mirror1.totbb.net/
 mirror2.tuxinator.org/
+mirror6.krfoss.org/
 mirrors-ca.muzzy.us/
 mirrors-ubuntu.behostings.com/
 mirrors.accretive-networks.net/
@@ -411,13 +416,13 @@ mirrors.egr.msu.edu/
 mirrors.evoluso.com/
 mirrors.fibianet.dk/
 mirrors.gbnetwork.com/
-mirrors.gethosted.online/
 mirrors.gigenet.com/
 mirrors.gofiber.vn/
 mirrors.hosterion.ro/
 mirrors.hostico.ro/
 mirrors.hostiserver.com/
 mirrors.huaweicloud.com/
+mirrors.idacore.com/
 mirrors.idcloudhost.com/
 mirrors.ipserverone.com/
 mirrors.ircam.fr/
@@ -534,6 +539,7 @@ ubuntu.cs.utah.edu/
 ubuntu.depo.gal/
 ubuntu.dts.mg/
 ubuntu.ethz.ch/
+ubuntu.excellmedia.net/
 ubuntu.grad.hr/
 ubuntu.grena.ge/
 ubuntu.grn.cat/
