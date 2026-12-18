@@ -1,5 +1,4 @@
 2degrees.nz/
-a1.mk/
 africloud.com/
 agdsn.de/
 at.dyi.ng/
@@ -53,7 +52,6 @@ krfoss.org/
 maeen.sa/
 marwan.ma/
 mirror.2degrees.nz/
-mirror.a1.mk/
 mirror.accum.se/
 mirror.admax.se/
 mirror.africloud.com/
