@@ -54,7 +54,6 @@ debian.mirror.uk.sargasso.net/
 debian.mirror.vu.lt/
 debian.mirror.web4u.cz/
 debian.mirrors.ovh.net/
-debian.mithril.re/
 debian.mnet.bg/
 debian.nautile.nc/
 debian.netcologne.de/
