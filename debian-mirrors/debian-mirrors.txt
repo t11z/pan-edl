@@ -239,6 +239,7 @@ mirror.mirohost.net/
 mirror.mk.de/
 mirror.mythic-beasts.com/
 mirror.neftm.ru/
+mirror.nitc.ac.in/
 mirror.nl.cdn-perfprod.com/
 mirror.nl.leaseweb.net/
 mirror.nyist.edu.cn/

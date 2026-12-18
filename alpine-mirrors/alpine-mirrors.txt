@@ -13,6 +13,7 @@ alpinelinux.mirror.garr.it/
 alpinelinux.mirrors.ovh.net/
 alpinemirror.truescape.fi/
 ap.edge.kernel.org/
+cdn.alpinelinux.org/
 distrohub.kyiv.ua/
 dl-cdn.alpinelinux.org/
 eu.edge.kernel.org/
