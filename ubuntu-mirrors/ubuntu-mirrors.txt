@@ -276,7 +276,6 @@ mirror.niif.hu/
 mirror.nitc.ac.in/
 mirror.nju.edu.cn/
 mirror.nl.altushost.com/
-mirror.nl.as215296.net/
 mirror.nl.leaseweb.net/
 mirror.nodesdirect.com/
 mirror.nogame-no.life/
@@ -361,7 +360,6 @@ mirror.us.leaseweb.net/
 mirror.usetelecom.com.br/
 mirror.vcu.edu/
 mirror.veesp.com/
-mirror.velden.media/
 mirror.verinomi.com/
 mirror.veritescil.com.tr/
 mirror.vietnix.vn/
@@ -593,7 +591,6 @@ ubuntu.pishgaman.net/
 ubuntu.repo.cure.edu.uy/
 ubuntu.repo.unpas.ac.id/
 ubuntu.securedservers.com/
-ubuntu.syxpi.fr/
 ubuntu.task.gda.pl/
 ubuntu.tuxuri.com/
 ubuntu.ucr.ac.cr/

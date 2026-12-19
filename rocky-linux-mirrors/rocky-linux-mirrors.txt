@@ -100,7 +100,6 @@ mirror.telepoint.bg/
 mirror.twds.com.tw/
 mirror.tzulo.com/
 mirror.uepg.br/
-mirror.uv.es/
 mirror.verinomi.com/
 mirror.veritescil.com.tr/
 mirror.volia.net/
@@ -260,7 +259,6 @@ www.swinburne.edu.au/
 www.twds.com.tw/
 www.tzulo.com/
 www.upr.edu/
-www.uv.es/
 www.vereinigte-stadtwerke.de/
 www.verinomi.com/
 www.veritescil.com.tr/

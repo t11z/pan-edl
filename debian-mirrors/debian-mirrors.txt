@@ -178,13 +178,13 @@ mirror.0x626b.com/
 mirror.141networks.com/
 mirror.23m.com/
 mirror.5i.fi/
+mirror.a1.mk/
 mirror.aarnet.edu.au/
 mirror.abaclouda.net/
 mirror.alastyr.com/
 mirror.alwyzon.net/
 mirror.amaze.com.au/
 mirror.apio-sys.fr/
-mirror.applebred.net/
 mirror.as35701.net/
 mirror.bgp.rodeo/
 mirror.bizflycloud.vn/
