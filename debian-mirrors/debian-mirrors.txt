@@ -1,5 +1,4 @@
 apt.tetaneutral.net/
-atl.mirrors.clouvider.net/
 de.mirrors.clouvider.net/
 deb-mir1.naitways.net/
 deb.bbxnet.sk/
@@ -144,7 +143,6 @@ ftp.sh.cvut.cz/
 ftp.sk.debian.org/
 ftp.stw-bonn.de/
 ftp.task.gda.pl/
-ftp.ticklers.org/
 ftp.tr.debian.org/
 ftp.tu-chemnitz.de/
 ftp.tugraz.at/
@@ -246,7 +244,6 @@ mirror.ox.ac.uk/
 mirror.pangkin.com/
 mirror.pixelhosting.nl/
 mirror.plusline.net/
-mirror.positive-internet.com/
 mirror.ps.kz/
 mirror.radishnetworks.net/
 mirror.raiolanetworks.com/
@@ -304,6 +301,7 @@ mirrors.jlu.edu.cn/
 mirrors.lug.mtu.edu/
 mirrors.nav.ro/
 mirrors.netix.net/
+mirrors.nxthost.com/
 mirrors.ocf.berkeley.edu/
 mirrors.pidginhost.com/
 mirrors.powernet.com.ru/
