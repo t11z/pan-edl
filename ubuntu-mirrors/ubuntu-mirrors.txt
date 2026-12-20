@@ -14,6 +14,7 @@ aze.archive.ubuntu.com/
 b.mirror.uk.isp.sky/
 babylon.cs.uh.edu/
 cdn.repo.cloudeka.id/
+cdn.ubuntu.repo.cloudeka.id/
 cz.archive.ubuntu.com/
 dal.mirrors.clouvider.net/
 de.mirrors.clouvider.net/
@@ -254,6 +255,7 @@ mirror.lzu.edu.cn/
 mirror.maeen.sa/
 mirror.marcusn.net/
 mirror.marwan.ma/
+mirror.math.princeton.edu/
 mirror.math.ucdavis.edu/
 mirror.metrocast.net/
 mirror.mia.velocihost.net/
