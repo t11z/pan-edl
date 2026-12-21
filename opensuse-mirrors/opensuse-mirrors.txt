@@ -16,7 +16,6 @@ download.org/
 en.opensuse.org/
 espejito.fder.edu.uy/
 fcix.net/
-fr2.rpmfind.net/
 free.nchc.org.tw/
 freedif.org/
 ftp.acc.umu.se/
@@ -65,6 +64,7 @@ mirror.download.org/
 mirror.fcix.net/
 mirror.firstyear.id.au/
 mirror.freedif.org/
+mirror.hashy0917.net/
 mirror.ihost.md/
 mirror.kakao.com/
 mirror.karneval.cz/
@@ -109,7 +109,6 @@ mirrors.tuna.tsinghua.edu.cn/
 mirrors.ucr.ac.cr/
 mirrors.ustc.edu.cn/
 mirrors.zju.edu.cn/
-mr.heru.id/
 net.sjtu.edu.cn/
 nnenix.mm.fcix.net/
 opensuse-mirror-gce-ap.susecloud.net/
@@ -136,7 +135,6 @@ randhost.com/
 repo.fedora.md/
 repo.iut.ac.ir/
 repo.ugm.ac.id/
-rpmfind.net/
 rsync.fedora.md/
 rsync.mirrors.163.com/
 rtin.bz/
@@ -166,6 +164,7 @@ www.gatech.edu/
 www.gigenet.com/
 www.gtlib.gatech.edu/
 www.halifax.rwth-aachen.de/
+www.hashy0917.net/
 www.hs-esslingen.de/
 www.iphh.net/
 www.jaist.ac.jp/
