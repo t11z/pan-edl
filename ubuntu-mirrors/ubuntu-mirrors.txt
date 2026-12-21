@@ -387,6 +387,7 @@ mirror1.ku.ac.th/
 mirror1.sox.rs/
 mirror1.totbb.net/
 mirror2.tuxinator.org/
+mirror5.krfoss.org/
 mirror6.krfoss.org/
 mirrors-ca.muzzy.us/
 mirrors-ubuntu.behostings.com/
