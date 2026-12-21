@@ -37,6 +37,7 @@ archlinux.ccns.ncku.edu.tw/
 archlinux.cs.nycu.edu.tw/
 archlinux.datagr.am/
 archlinux.doridian.net/
+archlinux.dynamict.se/
 archlinux.gay/
 archlinux.grena.ge/
 archlinux.interhost.co.il/
@@ -343,6 +344,7 @@ mirror.rackspace.com/
 mirror.rain.ne.jp/
 mirror.raiolanetworks.com/
 mirror.retropc.se/
+mirror.rosely.me/
 mirror.rznet.fr/
 mirror.sabay.com.kh/
 mirror.safiabidi.com/
@@ -417,7 +419,6 @@ mirrors.advancedhosters.com/
 mirrors.aliyun.com/
 mirrors.aminvakil.com/
 mirrors.atlas.net.co/
-mirrors.atviras.lt/
 mirrors.bfsu.edu.cn/
 mirrors.bloomu.edu/
 mirrors.cat.net/
