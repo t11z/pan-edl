@@ -260,6 +260,7 @@ mirror.math.ucdavis.edu/
 mirror.metrocast.net/
 mirror.mia.velocihost.net/
 mirror.mirohost.net/
+mirror.mm-ix.net/
 mirror.mrjester.net/
 mirror.mvizn.com/
 mirror.mythic-beasts.com/
@@ -538,6 +539,7 @@ ubuntu.ccns.ncku.edu.tw/
 ubuntu.cica.es/
 ubuntu.cs.nctu.edu.tw/
 ubuntu.cs.utah.edu/
+ubuntu.dcc.fc.up.pt/
 ubuntu.depo.gal/
 ubuntu.dts.mg/
 ubuntu.ethz.ch/
