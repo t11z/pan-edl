@@ -418,6 +418,7 @@ mirrors.acm.wpi.edu/
 mirrors.advancedhosters.com/
 mirrors.aliyun.com/
 mirrors.aminvakil.com/
+mirrors.arn-fai.net/
 mirrors.atlas.net.co/
 mirrors.bfsu.edu.cn/
 mirrors.bloomu.edu/
