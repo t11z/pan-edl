@@ -3,7 +3,6 @@ a1.mk/
 a2hosting.com/
 africloud.com/
 al-mirror.a2hosting.com/
-alma.acidman.thelefty.org/
 alma.as3741.net/
 alma.grid.wayne.edu/
 alma.hostingdunyam.com.tr/
@@ -26,9 +25,9 @@ almalinux.linux.n0c.ca/
 almalinux.linuxpatch.com/
 almalinux.mirror-services.net/
 almalinux.mirror.digitalpacific.com.au/
-almalinux.mirror.garr.it/
 almalinux.mirror.globo.tech/
 almalinux.mirror.katapult.io/
+almalinux.mirror.letscloud.io/
 almalinux.mirror.liquidtelecom.com/
 almalinux.mirror.liteserver.nl/
 almalinux.mirror.lunovpn.com/
@@ -54,7 +53,6 @@ almalinux.vpsttt.com/
 almalinux.web.trex.fi/
 almamirror.netdirekt.com.tr/
 almamirror.phoenixnap.com/
-alpha-labs.net/
 amscloud.co.id/
 aptus.co.tz/
 arc.kcl.ac.uk/
@@ -185,6 +183,7 @@ ir.almalinux.sindad.cloud/
 is.mirror.flokinet.net/
 it1.mirror.vhosting-it.com/
 it2.mirror.vhosting-it.com/
+itc.zju.edu.cn/
 ixirhost.com/
 jagoanhosting.com/
 jetserver.co.il/
@@ -227,8 +226,6 @@ mirror.alma.iad1.serverforge.org/
 mirror.alma.lax1.serverforge.org/
 mirror.almalinux.peralex.com/
 mirror.almalinux.si/
-mirror.alpha-labs.net/
-mirror.alpha-labs.net::almalinux/
 mirror.alwyzon.net/
 mirror.amscloud.co.id/
 mirror.amscloud.co.id::almalinux/
@@ -316,6 +313,7 @@ mirror.latigo.net/
 mirror.lchs.network/
 mirror.leitecastro.com/
 mirror.limda.net/
+mirror.linux.ec/
 mirror.liteserver.nl/
 mirror.lyrahosting.com/
 mirror.maeen.sa/
@@ -348,10 +346,10 @@ mirror.pit.teraswitch.com/
 mirror.plusline.net/
 mirror.previder.nl/
 mirror.ps.kz/
+mirror.qdei.co/
 mirror.rackspeed.de/
 mirror.raiolanetworks.com/
 mirror.randhost.com/
-mirror.rcg.sfu.ca/
 mirror.realcompute.io/
 mirror.renu.ac.ug/
 mirror.rnet.missouri.edu/
@@ -458,6 +456,7 @@ mirrors.xtom.de/
 mirrors.xtom.ee/
 mirrors.xtom.jp/
 mirrors.xtom.nl/
+mirrors.zju.edu.cn/
 mnl.aws.repo.almalinux.org/
 mobinhost.com/
 monovm.com/
@@ -497,6 +496,9 @@ phx.mirrors.clouvider.net/
 pit.mirror.jurassicinnovations.com/
 pkg.adfinis-on-exoscale.ch/
 planethoster.com/
+plug-mirror.rcac.purdue.edu/
+purduelug.org/
+qdei.co/
 qro.aws.repo.almalinux.org/
 rackspeed.de/
 raiolanetworks.com/
@@ -561,6 +563,7 @@ wiki.lug.ro/
 www.01link.net/
 www.2degrees.nz/
 www.4psa.com/
+www.Linux.ec/
 www.VPSnet.com/
 www.aarnet.edu.au/
 www.accum.se/
@@ -606,7 +609,6 @@ www.fi.muni.cz/
 www.fiu.edu/
 www.fnal.gov/
 www.freethought.uk/
-www.garr.it/
 www.gbnetwork.com/
 www.gigenet.com/
 www.group.one/
@@ -636,6 +638,7 @@ www.kent.ac.uk/
 www.kku.ac.th/
 www.knownhost.com/
 www.lchs.com.au/
+www.letscloud.io/
 www.limda.net/
 www.linkedin.com/
 www.lip6.fr/
@@ -674,7 +677,6 @@ www.rrze.fau.de/
 www.rwts.com.au/
 www.servaxnet.com/
 www.server.net/
-www.sfu.ca/
 www.shastacoe.org/
 www.shinjiru.com/
 www.siena.edu/
@@ -687,7 +689,6 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
-www.thelefty.org/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
