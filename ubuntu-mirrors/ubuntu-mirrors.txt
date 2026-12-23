@@ -115,7 +115,6 @@ linux.yz.yamagata-u.ac.jp/
 mir.linux.kg/
 miroir.univ-lorraine.fr/
 mirror-gw.elastis.id/
-mirror-hk.koddos.net/
 mirror-mk.interspace.com/
 mirror.01link.hk/
 mirror.23m.com/
@@ -258,7 +257,6 @@ mirror.marwan.ma/
 mirror.math.princeton.edu/
 mirror.math.ucdavis.edu/
 mirror.metrocast.net/
-mirror.mia.velocihost.net/
 mirror.mirohost.net/
 mirror.mm-ix.net/
 mirror.mrjester.net/
