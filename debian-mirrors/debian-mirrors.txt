@@ -255,7 +255,6 @@ mirror.shomepower.com/
 mirror.siena.edu/
 mirror.sinavps.ch/
 mirror.sitsa.com.ar/
-mirror.siwoo.org/
 mirror.sprinthost.ru/
 mirror.steadfast.net/
 mirror.telepoint.bg/
