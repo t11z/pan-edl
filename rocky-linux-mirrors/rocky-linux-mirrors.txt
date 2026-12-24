@@ -36,7 +36,6 @@ ftp.jaist.ac.jp/
 ftp.kaist.ac.kr/
 ftp.nluug.nl/
 ftp.sh.cvut.cz/
-ftp.swin.edu.au/
 ftp.yz.yamagata-u.ac.jp/
 gb.dyi.ng/
 gb.mirrors.cicku.me/
@@ -257,7 +256,6 @@ www.siliconhill.cz/
 www.slu.cz/
 www.spicernetworks.com/
 www.stadtwerke-soest.de/
-www.swinburne.edu.au/
 www.twds.com.tw/
 www.tzulo.com/
 www.upr.edu/
