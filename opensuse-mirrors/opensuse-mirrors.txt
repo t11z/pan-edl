@@ -8,11 +8,13 @@ cdn.opensuse.org/
 codingflyboy.mm.fcix.net/
 dc.uz/
 dispenser.yandex.net/
+distrohub.kyiv.ua/
 dotsrc.org/
 download.opensuse.id/
 download.opensuse.org/
 download.org/
 en.opensuse.org/
+espejito.fder.edu.uy/
 fcix.net/
 free.nchc.org.tw/
 freedif.org/
@@ -55,7 +57,6 @@ mirror.alwyzon.net/
 mirror.cedia.org.ec/
 mirror.clarkson.edu/
 mirror.csclub.uwaterloo.ca/
-mirror.datto.com/
 mirror.dc.uz/
 mirror.dogado.de/
 mirror.download.org/
@@ -155,6 +156,7 @@ www.cedia.org.ec/
 www.csc.fi/
 www.deac.eu/
 www.dogado.de/
+www.fder.edu.uy/
 www.fedora.md/
 www.garr.it/
 www.gatech.edu/

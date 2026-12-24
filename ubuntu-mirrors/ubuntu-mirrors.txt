@@ -2,7 +2,6 @@
 a.mirror.uk.isp.sky/
 ae.archive.ubuntu.com/
 archive.g4t1.pro/
-archive.linux.duke.edu/
 archive.ubuntu.com/
 archive.ubuntu.mirror.ba/
 archive.ubuntu.mirror.rafal.ca/
@@ -305,6 +304,7 @@ mirror.rcg.sfu.ca/
 mirror.realcompute.io/
 mirror.reenigne.net/
 mirror.renu.ac.ug/
+mirror.retentionrange.co.bw/
 mirror.rise.ph/
 mirror.rnet.missouri.edu/
 mirror.root.lu/
@@ -612,6 +612,5 @@ ucho.ignum.cz/
 uk.mirrors.clouvider.net/
 vn-mirrors.vhost.vn/
 www-ftp.lip6.fr/
-www.club.cc.cmu.edu/
 www.gtlib.gatech.edu/
 www.mirrorservice.org/

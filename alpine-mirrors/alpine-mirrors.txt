@@ -34,7 +34,6 @@ mirror.2degrees.nz/
 mirror.5i.fi/
 mirror.aarnet.edu.au/
 mirror.accum.se/
-mirror.acm.umn.edu/
 mirror.alwyzon.net/
 mirror.bahnhof.net/
 mirror.clarkson.edu/
