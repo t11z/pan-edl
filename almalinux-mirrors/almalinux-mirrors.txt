@@ -3,10 +3,8 @@ a1.mk/
 a2hosting.com/
 africloud.com/
 al-mirror.a2hosting.com/
-alma.acidman.thelefty.org/
 alma.as3741.net/
 alma.grid.wayne.edu/
-alma.hostingdunyam.com.tr/
 alma.idhosting.pl/
 alma.mirror.nyuad.nyu.edu/
 alma.mirror.serversaustralia.com.au/
@@ -36,7 +34,6 @@ almalinux.mirror.lunovpn.com/
 almalinux.mirror.net.za/
 almalinux.mirror.shastacoe.net/
 almalinux.mirror.sofia.incognet.io/
-almalinux.mirror.thegigabit.com/
 almalinux.mirror.ukraine.com.ua/
 almalinux.mirror.wearetriple.com/
 almalinux.mirrors.behostings.net/
@@ -51,7 +48,6 @@ almalinux.ourhome.kiwi/
 almalinux.savoirfairelinux.net/
 almalinux.si/
 almalinux.uib.no/
-almalinux.vpsttt.com/
 almalinux.web.trex.fi/
 almamirror.netdirekt.com.tr/
 almamirror.phoenixnap.com/
@@ -60,11 +56,11 @@ amscloud.co.id/
 aptus.co.tz/
 arc.kcl.ac.uk/
 ash.mirrors.clouvider.net/
+asnet.am/
 atl-mirror.hivelocity.almalinux.org/
 atl.mirrors.ezscale.cloud/
 atl.mirrors.knownhost.com/
 aws.amazon.com/
-azvps.vn/
 beltelecom.by/
 bharatdatacenter.com/
 bitency.nl/
@@ -98,6 +94,7 @@ de.mirrors.clouvider.net/
 dedic-center.ru/
 den.aws.repo.almalinux.org/
 dewabiz.com/
+distrohub.kyiv.ua/
 diyarciftci.xyz/
 docker.ru/
 doit.missouri.edu/
@@ -106,6 +103,7 @@ dotsrc.org/
 dsu.edu/
 dtw-mirror.rackgenius.com/
 ekiphost.com/
+elice.io/
 elmirror.cl/
 en.isoc.org.il/
 eng.mephi.ru/
@@ -136,7 +134,6 @@ ftp.lip6.fr/
 ftp.lug.ro/
 ftp.lysator.liu.se/
 ftp.psnc.pl/
-ftp.sakura.ad.jp/
 ftp.sh.cvut.cz/
 ftp.swin.edu.au/
 ftp.tc.edu.tw/
@@ -147,7 +144,6 @@ ftp.yz.yamagata-u.ac.jp/
 ge.mirror.cloud9.ge/
 github.com/
 globo.tech/
-gofiber.vn/
 gsl-syd.mm.fcix.net/
 hcc-mirror.unl.edu/
 hcc.unl.edu/
@@ -164,10 +160,9 @@ hostbaran.com/
 hoster.kz/
 hosterion.ro/
 hostico.ro/
-hostingdunyam.com.tr/
+hostiko.com.ua/
 iad.mirror.rackspace.com/
 icscoe.jp/
-idcloudhost.com/
 idhosting.pl/
 ihost.md/
 incognet.io/
@@ -193,6 +188,7 @@ kartolo.sby.datautama.net.id/
 katapult.io/
 kozyatagi.mirror.guzel.net.tr/
 krfoss.org/
+krnk.org/
 la.mirrors.clouvider.net/
 latigo.net/
 leaseweb.com/
@@ -235,7 +231,6 @@ mirror.arc.kcl.ac.uk/
 mirror.as3741.net/
 mirror.ati.tn/
 mirror.az31.cloudpropeller.com/
-mirror.azvps.vn/
 mirror.bacloud.com/
 mirror.bahnhof.net/
 mirror.bf-net.ch/
@@ -267,6 +262,7 @@ mirror.docker.ru/
 mirror.dogado.de/
 mirror.domainhizmetleri.com/
 mirror.ekiphost.com/
+mirror.elice.io/
 mirror.esecuredata.com/
 mirror.eu.4psacloud.com/
 mirror.eu.ossplanet.net/
@@ -291,6 +287,7 @@ mirror.hostarts.dz/
 mirror.hostbaran.com/
 mirror.hoster.kz/
 mirror.hosthink.net/
+mirror.hostiko.network/
 mirror.hs-esslingen.de/
 mirror.ibcp.fr/
 mirror.ihost.md/
@@ -391,6 +388,7 @@ mirror.wd6.net/
 mirror.wdc2.us.leaseweb.net/
 mirror.webworld.ie/
 mirror.wiseglobalsolutions.com/
+mirror.wonchan.net/
 mirror.xcobean.co.ke/
 mirror.xenyth.net/
 mirror.xeonbd.com/
@@ -402,7 +400,7 @@ mirror1.sox.rs/
 mirror3.krfoss.org/
 mirrors.aliyun.com/
 mirrors.almalinux.org/
-mirrors.bkns.vn/
+mirrors.asnet.am/
 mirrors.bmcc.edu/
 mirrors.bytes.ua/
 mirrors.c0urier.net/
@@ -414,22 +412,19 @@ mirrors.dotsrc.org/
 mirrors.egr.msu.edu/
 mirrors.fibianet.dk/
 mirrors.ft.uam.es/
-mirrors.gbnetwork.com/
 mirrors.gethosted.online/
 mirrors.gigenet.com/
-mirrors.gofiber.vn/
 mirrors.hosterion.ro/
 mirrors.hostever.com/
 mirrors.hostico.ro/
 mirrors.hostiserver.com/
-mirrors.idcloudhost.com/
 mirrors.ipserverone.com/
 mirrors.iu13.net/
+mirrors.krnk.org/
 mirrors.melbourne.co.uk/
 mirrors.mvps.net/
 mirrors.nav.ro/
 mirrors.neterra.net/
-mirrors.nhanhoa.com/
 mirrors.nxthost.com/
 mirrors.nz.zappie.host/
 mirrors.oblivion.online/
@@ -467,7 +462,6 @@ net.sjtu.edu.cn/
 neterra.ne/
 nevacloud.com/
 nexril.net/
-nhanhoa.com/
 nl.mirror.flokinet.net/
 nl.mirrors.clouvider.net/
 nnenix.mm.fcix.net/
@@ -540,7 +534,6 @@ tech.africa/
 telepoint.bg/
 teraswitch.com/
 terrahost.no/
-thegigabit.com/
 tino.org/
 truenetwork.ru/
 tx-mirror.tier.net/
@@ -554,7 +547,6 @@ veesp.com/
 vhost.vn/
 vn-mirrors.vhost.vn/
 volico.mm.fcix.net/
-vpsttt.com/
 wayne.edu/
 wiki.almalinux.org/
 wiki.lug.ro/
@@ -579,7 +571,6 @@ www.bacloud.com/
 www.bahnhof.net/
 www.behostings.com/
 www.belnet.be/
-www.bkns.vn/
 www.bme.hu/
 www.c0urier.net/
 www.cedia.edu.ec/
@@ -608,7 +599,6 @@ www.fiu.edu/
 www.fnal.gov/
 www.freethought.uk/
 www.garr.it/
-www.gbnetwork.com/
 www.gethosted.online/
 www.gigenet.com/
 www.group.one/
@@ -675,7 +665,6 @@ www.qlu.edu.cn/
 www.rackspace.com/
 www.rrze.fau.de/
 www.rwts.com.au/
-www.sakura.ad.jp/
 www.servaxnet.com/
 www.server.net/
 www.sfu.ca/
@@ -691,7 +680,6 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
-www.thelefty.org/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
@@ -719,6 +707,7 @@ www.wiseglobalsolutions.com/
 www.xeonbd.com/
 www.yamagata-u.ac.jp/
 www.yuccatelecom.com/
+wwww.wonchan.net/
 xcobean.co.ke/
 xenyth.net/
 xtom.com/
