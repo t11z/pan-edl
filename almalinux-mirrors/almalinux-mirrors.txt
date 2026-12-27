@@ -106,7 +106,6 @@ dotsrc.org/
 dsu.edu/
 dtw-mirror.rackgenius.com/
 ekiphost.com/
-elice.io/
 elmirror.cl/
 en.isoc.org.il/
 eng.mephi.ru/
@@ -270,7 +269,6 @@ mirror.docker.ru/
 mirror.dogado.de/
 mirror.domainhizmetleri.com/
 mirror.ekiphost.com/
-mirror.elice.io/
 mirror.esecuredata.com/
 mirror.eu.4psacloud.com/
 mirror.eu.ossplanet.net/
@@ -448,7 +446,6 @@ mirrors.ruk-com.cloud/
 mirrors.sonic.net/
 mirrors.storpool.com/
 mirrors.teamcloud.am/
-mirrors.tencent.com/
 mirrors.tino.org/
 mirrors.ucr.ac.cr/
 mirrors.ukfast.co.uk/
@@ -537,6 +534,7 @@ sg.gs/
 siliconhill.cz/
 sindad.com/
 soonkeat.sg/
+southfront.mm.fcix.net/
 stix.mm.fcix.net/
 storpool.com/
 syd.mirror.rackspace.com/
@@ -699,7 +697,6 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
-www.tencent.com/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
