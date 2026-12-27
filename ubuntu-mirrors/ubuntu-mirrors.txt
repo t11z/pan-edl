@@ -26,6 +26,7 @@ downloads.exascale.co.uk/
 drmirror.physi.uni-heidelberg.de/
 dsync.krfoss.org/
 dtw-mirror.rackgenius.com/
+elmirror.cl/
 free.nchc.org.tw/
 ftp-stud.hs-esslingen.de/
 ftp.acc.umu.se/
@@ -415,6 +416,7 @@ mirrors.egr.msu.edu/
 mirrors.evoluso.com/
 mirrors.fibianet.dk/
 mirrors.gbnetwork.com/
+mirrors.gethosted.online/
 mirrors.gigenet.com/
 mirrors.gofiber.vn/
 mirrors.hosterion.ro/
@@ -519,7 +521,6 @@ sg-mirrors.vhost.vn/
 softlibre.unizar.es/
 storage.dim.uchile.cl/
 suro.ubaya.ac.id/
-suse.uni-leipzig.de/
 tux.rainside.sk/
 tw1.mirror.blendbyte.net/
 ubuntu-archive.interhost.co.il/
@@ -538,7 +539,6 @@ ubuntu.cs.nctu.edu.tw/
 ubuntu.cs.utah.edu/
 ubuntu.dcc.fc.up.pt/
 ubuntu.depo.gal/
-ubuntu.dts.mg/
 ubuntu.ethz.ch/
 ubuntu.excellmedia.net/
 ubuntu.grad.hr/
