@@ -77,7 +77,6 @@ ftp.tc.edu.tw/
 ftp.tku.edu.tw/
 ftp.tsukuba.wide.ad.jp/
 ftp.tu-chemnitz.de/
-ftp.tu-ilmenau.de/
 ftp.tudelft.nl/
 ftp.tw.debian.org/
 ftp.u-picardie.fr/
