@@ -78,6 +78,7 @@ mirror.uepg.br/
 mirror.ungleich.ch/
 mirror.verinomi.com/
 mirror.vinehost.net/
+mirror.xcobean.co.ke/
 mirror.xtom.com.hk/
 mirror.yandex.ru/
 mirror.yunexal.com/
