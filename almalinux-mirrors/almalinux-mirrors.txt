@@ -55,7 +55,6 @@ almalinux.web.trex.fi/
 almamirror.netdirekt.com.tr/
 almamirror.phoenixnap.com/
 alpha-labs.net/
-aptus.co.tz/
 arc.kcl.ac.uk/
 ash.mirrors.clouvider.net/
 asnet.am/
@@ -97,7 +96,6 @@ de.mirrors.clouvider.net/
 dedic-center.ru/
 den.aws.repo.almalinux.org/
 dewabiz.com/
-distrohub.kyiv.ua/
 diyarciftci.xyz/
 docker.ru/
 doit.missouri.edu/
@@ -144,7 +142,6 @@ ftp.ucsb.edu/
 ftp.udx.icscoe.jp/
 ftp.uni-bayreuth.de/
 ftp.yz.yamagata-u.ac.jp/
-ge.mirror.cloud9.ge/
 github.com/
 globo.tech/
 gofiber.vn/
@@ -159,11 +156,11 @@ hnd.cl/
 hnl.fastly.repo.almalinux.org/
 home.cern/
 host4.biz/
+hostarts.dz/
 hostbaran.com/
 hoster.kz/
 hosterion.ro/
 hostico.ro/
-hostiko.com.ua/
 hostingdunyam.com.tr/
 iad.mirror.rackspace.com/
 icscoe.jp/
@@ -230,7 +227,6 @@ mirror.alpha-labs.net/
 mirror.alpha-labs.net::almalinux/
 mirror.alwyzon.net/
 mirror.anquan.cl/
-mirror.aptus.co.tz/
 mirror.arc.kcl.ac.uk/
 mirror.as3741.net/
 mirror.ati.tn/
@@ -288,10 +284,10 @@ mirror.hnd.cl/
 mirror.hoasted.com/
 mirror.host.ag/
 mirror.host4biz.eu/
+mirror.hostarts.dz/
 mirror.hostbaran.com/
 mirror.hoster.kz/
 mirror.hosthink.net/
-mirror.hostiko.network/
 mirror.hs-esslingen.de/
 mirror.ibcp.fr/
 mirror.ihost.md/
@@ -346,9 +342,11 @@ mirror.pit.teraswitch.com/
 mirror.plusline.net/
 mirror.previder.nl/
 mirror.ps.kz/
+mirror.qdei.co/
 mirror.rackspeed.de/
 mirror.raiolanetworks.com/
 mirror.randhost.com/
+mirror.rcg.sfu.ca/
 mirror.realcompute.io/
 mirror.renu.ac.ug/
 mirror.rnet.missouri.edu/
@@ -395,7 +393,6 @@ mirror.xcobean.co.ke/
 mirror.xenyth.net/
 mirror.xeonbd.com/
 mirror.yandex.ru/
-mirror.yer.az/
 mirror.yuki.net.uk/
 mirror.zyner.org/
 mirror1.sox.rs/
@@ -443,6 +440,7 @@ mirrors.ruk-com.cloud/
 mirrors.sonic.net/
 mirrors.storpool.com/
 mirrors.teamcloud.am/
+mirrors.tencent.com/
 mirrors.tino.org/
 mirrors.ucr.ac.cr/
 mirrors.ukfast.co.uk/
@@ -497,6 +495,7 @@ pkg.adfinis-on-exoscale.ch/
 planethoster.com/
 plug-mirror.rcac.purdue.edu/
 purduelug.org/
+qdei.co/
 qro.aws.repo.almalinux.org/
 rackgenius.com/
 rackspeed.de/
@@ -588,7 +587,6 @@ www.cedia.edu.ec/
 www.chpc.utah.edu/
 www.chroot.ro/
 www.cixug.gal/
-www.cloud9.ge/
 www.clouvider.com/
 www.codeforhost.com/
 www.cogentco.com/
@@ -679,6 +677,7 @@ www.rrze.fau.de/
 www.rwts.com.au/
 www.servaxnet.com/
 www.server.net/
+www.sfu.ca/
 www.shastacoe.org/
 www.shinjiru.com/
 www.siena.edu/
@@ -691,6 +690,7 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
+www.tencent.com/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
@@ -723,7 +723,6 @@ xcobean.co.ke/
 xenyth.net/
 xtom.com/
 yandex.ru/
-yer.az/
 yuki.net.uk/
 zappiehost.com/
 ziplyfiber.com/
