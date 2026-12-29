@@ -378,7 +378,6 @@ mirror.trap.moe/
 mirror.trapmaid.org/
 mirror.truenetwork.ru/
 mirror.tux.si/
-mirror.tux.si:8873/
 mirror.twds.com.tw/
 mirror.tzulo.com/
 mirror.ubrco.de/

@@ -39,6 +39,7 @@ debian.lth.se/
 debian.ludost.net/
 debian.mirror.ac.ke/
 debian.mirror.constant.com/
+debian.mirror.digitalpacific.com.au/
 debian.mirror.garr.it/
 debian.mirror.globo.tech/
 debian.mirror.iphh.net/
@@ -83,7 +84,6 @@ debian.xtdv.net/
 debianmirror.una.ac.cr/
 debpkg.libranext.com/
 depot-debian.univ-reunion.fr/
-distrohub.kyiv.ua/
 free.hands.com/
 ftp-stud.hs-esslingen.de/
 ftp.acc.umu.se/
@@ -327,6 +327,7 @@ mirrors.xtom.nl/
 mirrors.zju.edu.cn/
 mirrorservice.org/
 mr.heru.id/
+nl.mirror.flokinet.net/
 nyc.mirrors.clouvider.net/
 opensource.nchc.org.tw/
 pkg.adfinis-on-exoscale.ch/
