@@ -96,6 +96,7 @@ de.mirrors.clouvider.net/
 dedic-center.ru/
 den.aws.repo.almalinux.org/
 dewabiz.com/
+distrohub.kyiv.ua/
 diyarciftci.xyz/
 docker.ru/
 doit.missouri.edu/
@@ -135,6 +136,7 @@ ftp.lip6.fr/
 ftp.lug.ro/
 ftp.lysator.liu.se/
 ftp.psnc.pl/
+ftp.sakura.ad.jp/
 ftp.sh.cvut.cz/
 ftp.swin.edu.au/
 ftp.tc.edu.tw/
@@ -142,6 +144,7 @@ ftp.ucsb.edu/
 ftp.udx.icscoe.jp/
 ftp.uni-bayreuth.de/
 ftp.yz.yamagata-u.ac.jp/
+ge.mirror.cloud9.ge/
 github.com/
 globo.tech/
 gofiber.vn/
@@ -161,6 +164,7 @@ hostbaran.com/
 hoster.kz/
 hosterion.ro/
 hostico.ro/
+hostiko.com.ua/
 hostingdunyam.com.tr/
 iad.mirror.rackspace.com/
 icscoe.jp/
@@ -200,6 +204,7 @@ lidsol.fi-b.unam.mx/
 lidsol.unam.mx/
 linux-mirrors.fnal.gov/
 linux.domainesia.com/
+linux.duke.edu/
 linuxpatch.com/
 linuxsoft.cern.ch/
 lon.mirror.rackspace.com/
@@ -226,7 +231,6 @@ mirror.almalinux.si/
 mirror.alpha-labs.net/
 mirror.alpha-labs.net::almalinux/
 mirror.alwyzon.net/
-mirror.anquan.cl/
 mirror.arc.kcl.ac.uk/
 mirror.as3741.net/
 mirror.ati.tn/
@@ -288,6 +292,7 @@ mirror.hostarts.dz/
 mirror.hostbaran.com/
 mirror.hoster.kz/
 mirror.hosthink.net/
+mirror.hostiko.network/
 mirror.hs-esslingen.de/
 mirror.ibcp.fr/
 mirror.ihost.md/
@@ -309,6 +314,7 @@ mirror.latigo.net/
 mirror.lchs.network/
 mirror.leitecastro.com/
 mirror.limda.net/
+mirror.linux.duke.edu/
 mirror.linux.ec/
 mirror.liteserver.nl/
 mirror.lyrahosting.com/
@@ -346,7 +352,6 @@ mirror.qdei.co/
 mirror.rackspeed.de/
 mirror.raiolanetworks.com/
 mirror.randhost.com/
-mirror.rcg.sfu.ca/
 mirror.realcompute.io/
 mirror.renu.ac.ug/
 mirror.rnet.missouri.edu/
@@ -393,6 +398,7 @@ mirror.xcobean.co.ke/
 mirror.xenyth.net/
 mirror.xeonbd.com/
 mirror.yandex.ru/
+mirror.yer.az/
 mirror.yuki.net.uk/
 mirror.zyner.org/
 mirror1.sox.rs/
@@ -440,7 +446,6 @@ mirrors.ruk-com.cloud/
 mirrors.sonic.net/
 mirrors.storpool.com/
 mirrors.teamcloud.am/
-mirrors.tencent.com/
 mirrors.tino.org/
 mirrors.ucr.ac.cr/
 mirrors.ukfast.co.uk/
@@ -571,7 +576,6 @@ www.aliyun.com/
 www.almalinux.org/
 www.altushost.com/
 www.alwyzon.com/
-www.anquan.cl/
 www.ans.co.uk/
 www.anywair.com/
 www.arnes.si/
@@ -587,6 +591,7 @@ www.cedia.edu.ec/
 www.chpc.utah.edu/
 www.chroot.ro/
 www.cixug.gal/
+www.cloud9.ge/
 www.clouvider.com/
 www.codeforhost.com/
 www.cogentco.com/
@@ -675,9 +680,9 @@ www.qlu.edu.cn/
 www.rackspace.com/
 www.rrze.fau.de/
 www.rwts.com.au/
+www.sakura.ad.jp/
 www.servaxnet.com/
 www.server.net/
-www.sfu.ca/
 www.shastacoe.org/
 www.shinjiru.com/
 www.siena.edu/
@@ -690,7 +695,6 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
-www.tencent.com/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
@@ -723,6 +727,7 @@ xcobean.co.ke/
 xenyth.net/
 xtom.com/
 yandex.ru/
+yer.az/
 yuki.net.uk/
 zappiehost.com/
 ziplyfiber.com/

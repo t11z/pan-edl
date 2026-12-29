@@ -107,7 +107,6 @@ kartolo.sby.datautama.net.id/
 kozyatagi.mirror.guzel.net.tr/
 kr.mirror.tefexia.net/
 la.mirrors.clouvider.net/
-labs.eif.urjc.es/
 linux.domainesia.com/
 linux.limefiber.ke/
 linux.yz.yamagata-u.ac.jp/
@@ -350,6 +349,7 @@ mirror.umd.edu/
 mirror.unair.ac.id/
 mirror.unesp.br/
 mirror.unet.by/
+mirror.unimagdalena.edu.co/
 mirror.united-gameserver.de/
 mirror.unix-solutions.be/
 mirror.uoregon.edu/
