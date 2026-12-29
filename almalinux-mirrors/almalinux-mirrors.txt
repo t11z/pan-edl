@@ -136,7 +136,6 @@ ftp.lip6.fr/
 ftp.lug.ro/
 ftp.lysator.liu.se/
 ftp.psnc.pl/
-ftp.sakura.ad.jp/
 ftp.sh.cvut.cz/
 ftp.swin.edu.au/
 ftp.tc.edu.tw/
@@ -231,6 +230,7 @@ mirror.almalinux.si/
 mirror.alpha-labs.net/
 mirror.alpha-labs.net::almalinux/
 mirror.alwyzon.net/
+mirror.anquan.cl/
 mirror.arc.kcl.ac.uk/
 mirror.as3741.net/
 mirror.ati.tn/
@@ -339,6 +339,7 @@ mirror.nl.leaseweb.net/
 mirror.nodesdirect.com/
 mirror.nodespace.com/
 mirror.nogame-no.life/
+mirror.nyist.edu.cn/
 mirror.olfe.tr/
 mirror.ourhost.az/
 mirror.ox.ac.uk/
@@ -352,6 +353,7 @@ mirror.qdei.co/
 mirror.rackspeed.de/
 mirror.raiolanetworks.com/
 mirror.randhost.com/
+mirror.rcg.sfu.ca/
 mirror.realcompute.io/
 mirror.renu.ac.ug/
 mirror.rnet.missouri.edu/
@@ -393,7 +395,6 @@ mirror.wd6.net/
 mirror.wdc2.us.leaseweb.net/
 mirror.webworld.ie/
 mirror.wiseglobalsolutions.com/
-mirror.wonchan.net/
 mirror.xcobean.co.ke/
 mirror.xenyth.net/
 mirror.xeonbd.com/
@@ -435,6 +436,7 @@ mirrors.mvps.net/
 mirrors.nav.ro/
 mirrors.neterra.net/
 mirrors.nhanhoa.com/
+mirrors.nju.edu.cn/
 mirrors.nxthost.com/
 mirrors.nz.zappie.host/
 mirrors.oblivion.online/
@@ -526,6 +528,7 @@ ruk-com.cloud/
 rwth-aachen.de/
 sabay.com.kh/
 savoirfairelinux.com/
+sci.nju.edu.cn/
 seattle.crazyfast.us/
 serverforge.org/
 serversaustralia.com.au/
@@ -576,6 +579,7 @@ www.aliyun.com/
 www.almalinux.org/
 www.altushost.com/
 www.alwyzon.com/
+www.anquan.cl/
 www.ans.co.uk/
 www.anywair.com/
 www.arnes.si/
@@ -668,6 +672,7 @@ www.nic.cz/
 www.nic.funet.fi/
 www.nodespace.com/
 www.nxthost.com/
+www.nyist.edu.cn/
 www.onenet.net/
 www.ovhcloud.com/
 www.ox.ac.uk/
@@ -680,9 +685,9 @@ www.qlu.edu.cn/
 www.rackspace.com/
 www.rrze.fau.de/
 www.rwts.com.au/
-www.sakura.ad.jp/
 www.servaxnet.com/
 www.server.net/
+www.sfu.ca/
 www.shastacoe.org/
 www.shinjiru.com/
 www.siena.edu/
@@ -722,7 +727,6 @@ www.wiseglobalsolutions.com/
 www.xeonbd.com/
 www.yamagata-u.ac.jp/
 www.yuccatelecom.com/
-wwww.wonchan.net/
 xcobean.co.ke/
 xenyth.net/
 xtom.com/
