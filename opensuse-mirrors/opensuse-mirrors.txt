@@ -84,6 +84,7 @@ mirror.rtin.bz/
 mirror.shomepower.com/
 mirror.siena.edu/
 mirror.sjtu.edu.cn/
+mirror.squ.edu.om/
 mirror.stadtwerke-soest.de/
 mirror.tech.africa/
 mirror.tele-media.net/
