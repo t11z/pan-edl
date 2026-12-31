@@ -56,6 +56,7 @@ almamirror.netdirekt.com.tr/
 almamirror.phoenixnap.com/
 alpha-labs.net/
 amscloud.co.id/
+aptus.co.tz/
 arc.kcl.ac.uk/
 ash.mirrors.clouvider.net/
 asnet.am/
@@ -236,6 +237,7 @@ mirror.alwyzon.net/
 mirror.amscloud.co.id/
 mirror.amscloud.co.id::almalinux/
 mirror.anquan.cl/
+mirror.aptus.co.tz/
 mirror.arc.kcl.ac.uk/
 mirror.as3741.net/
 mirror.ati.tn/
@@ -298,6 +300,7 @@ mirror.hostbaran.com/
 mirror.hoster.kz/
 mirror.hosthink.net/
 mirror.hostiko.network/
+mirror.hs-esslingen.de/
 mirror.ibcp.fr/
 mirror.ihost.md/
 mirror.in2p3.fr/
@@ -313,6 +316,7 @@ mirror.jingk.ai/
 mirror.junda.nl/
 mirror.karneval.cz/
 mirror.kku.ac.th/
+mirror.krfoss.org/
 mirror.latigo.net/
 mirror.lchs.network/
 mirror.leitecastro.com/
@@ -398,6 +402,7 @@ mirror.wd6.net/
 mirror.wdc2.us.leaseweb.net/
 mirror.webworld.ie/
 mirror.wiseglobalsolutions.com/
+mirror.wonchan.net/
 mirror.xcobean.co.ke/
 mirror.xenyth.net/
 mirror.xeonbd.com/
@@ -452,7 +457,6 @@ mirrors.ruk-com.cloud/
 mirrors.sonic.net/
 mirrors.storpool.com/
 mirrors.teamcloud.am/
-mirrors.tencent.com/
 mirrors.tino.org/
 mirrors.ucr.ac.cr/
 mirrors.ukfast.co.uk/
@@ -635,6 +639,7 @@ www.hoasted.com/
 www.host.ag/
 www.hosthink.net/
 www.hostiserver.com/
+www.hs-esslingen.de/
 www.ibcp.fr/
 www.idkom.de/
 www.iij.ad.jp/
@@ -705,7 +710,6 @@ www.stadtwerke-soest.de/
 www.steadfast.net/
 www.swinburne.edu.au/
 www.telecomarmenia.am/
-www.tencent.com/
 www.tier.net/
 www.transip.nl/
 www.trex.fi/
@@ -733,6 +737,7 @@ www.wiseglobalsolutions.com/
 www.xeonbd.com/
 www.yamagata-u.ac.jp/
 www.yuccatelecom.com/
+wwww.wonchan.net/
 xcobean.co.ke/
 xenyth.net/
 xtom.com/
