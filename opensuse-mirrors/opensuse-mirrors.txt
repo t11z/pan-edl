@@ -87,7 +87,6 @@ mirror.sjtu.edu.cn/
 mirror.squ.edu.om/
 mirror.stadtwerke-soest.de/
 mirror.tech.africa/
-mirror.tele-media.net/
 mirror.tspu.ru/
 mirror.uepg.br/
 mirror.ufscar.br/
@@ -129,7 +128,6 @@ opensuse.mirror.liquidtelecom.com/
 opensuse.mirror.liteserver.nl/
 opensuse.mirror.net.za/
 opensuse.mirror.simafri.com/
-opensuse.mirrors.proxad.net/
 opensuse.org/
 opensuse.ucom.am/
 pkg.adfinis-on-exoscale.ch/
@@ -146,7 +144,6 @@ sci.nju.edu.cn/
 slc-mirror.opensuse.org/
 stadtwerke-soest.de/
 tech.africa/
-tele-media.net/
 tspu.edu.ru/
 tuna.moe/
 tux.rainside.sk/
@@ -162,7 +159,6 @@ www.deac.eu/
 www.dogado.de/
 www.fder.edu.uy/
 www.fedora.md/
-www.free.fr/
 www.garr.it/
 www.gatech.edu/
 www.gigenet.com/
